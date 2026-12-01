@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30 11:16 KST",
- "total": 139,
+ "updated_at": "2026-12-01 18:37 KST",
+ "total": 137,
  "jobs": [
   {
    "company": "카카오",
@@ -375,6 +375,72 @@
    "verified": "2026-08-18"
   },
   {
+   "company": "kakao mobility",
+   "title": "[공동체] 카카오모빌리티 QA 엔지니어",
+   "experience": "-",
+   "location": "판교",
+   "source": "기업 채용페이지",
+   "url": "https://careers.kakao.com/jobs/S-4732",
+   "deadline": "상시",
+   "notes": "카카오 공식 채용 API 수집",
+   "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "Manager, Customer Service Quality Assurance",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317393",
+   "deadline": "상시",
+   "notes": "2026-11-30 업데이트",
+   "work_type": "해외"
+  },
+  {
+   "company": "Coupang",
+   "title": "Senior Manager, CS QA & Performance Management",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
+   "deadline": "상시",
+   "notes": "2026-11-25 업데이트",
+   "work_type": "해외"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer (1-Year Contract)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
+   "deadline": "상시",
+   "notes": "2026-11-25 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer Intern (3-month Internship)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
+   "deadline": "상시",
+   "notes": "2026-11-25 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Welo Data",
+   "title": "Crux - Video and Audio QA - English (US)",
+   "experience": "공고 참조",
+   "location": "풀리모트 (USA Only)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
+  },
+  {
    "company": "토스뱅크",
    "title": "QA Specialist (일반계약직)",
    "experience": "공고 참조",
@@ -690,28 +756,6 @@
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/392257",
    "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "씨그로",
-   "title": "AI-Driven QA Engineer(1~2년)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/391788",
-   "deadline": "2026-11-30",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "씨그로",
-   "title": "AI-Driven QA Lead(3~7년)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/391782",
-   "deadline": "2026-11-30",
    "notes": "",
    "work_type": "국내"
   },
@@ -1055,72 +1099,6 @@
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
-  },
-  {
-   "company": "kakao mobility",
-   "title": "[공동체] 카카오모빌리티 QA 엔지니어",
-   "experience": "-",
-   "location": "판교",
-   "source": "기업 채용페이지",
-   "url": "https://careers.kakao.com/jobs/S-4732",
-   "deadline": "상시",
-   "notes": "카카오 공식 채용 API 수집",
-   "work_type": "국내"
-  },
-  {
-   "company": "Coupang",
-   "title": "Manager, Customer Service Quality Assurance",
-   "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317393",
-   "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "Coupang",
-   "title": "Senior Manager, CS QA & Performance Management",
-   "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
-   "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer (1-Year Contract)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
-   "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer Intern (3-month Internship)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
-   "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Welo Data",
-   "title": "Crux - Video and Audio QA - English (US)",
-   "experience": "공고 참조",
-   "location": "풀리모트 (USA Only)",
-   "source": "WeWorkRemotely",
-   "url": "https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
-   "deadline": "미표기",
-   "notes": "",
-   "work_type": "리모트"
   },
   {
    "company": "Truelogic Software",
