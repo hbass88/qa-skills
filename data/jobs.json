@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01 18:37 KST",
- "total": 137,
+ "updated_at": "2026-12-03 01:28 KST",
+ "total": 136,
  "jobs": [
   {
    "company": "카카오",
@@ -404,8 +404,19 @@
    "source": "기업 채용페이지 (Greenhouse)",
    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
    "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
+   "notes": "2026-12-02 업데이트",
    "work_type": "해외"
+  },
+  {
+   "company": "Coupang",
+   "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
+   "experience": "공고 참조",
+   "location": "Seoul, South Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
+   "deadline": "상시",
+   "notes": "2026-12-02 업데이트",
+   "work_type": "국내"
   },
   {
    "company": "Moloco",
@@ -415,7 +426,7 @@
    "source": "기업 채용페이지 (Greenhouse)",
    "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
    "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
+   "notes": "2026-12-01 업데이트",
    "work_type": "국내"
   },
   {
@@ -426,7 +437,7 @@
    "source": "기업 채용페이지 (Greenhouse)",
    "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
    "deadline": "상시",
-   "notes": "2026-11-25 업데이트",
+   "notes": "2026-12-01 업데이트",
    "work_type": "국내"
   },
   {
@@ -756,17 +767,6 @@
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/392257",
    "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "센트비(Sentbe)",
-   "title": "SentBiz QA",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/390727",
-   "deadline": "2026-12-01",
    "notes": "",
    "work_type": "국내"
   },
@@ -1362,17 +1362,6 @@
    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8222269",
    "deadline": "상시",
    "notes": "2026-10-30 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "쓰리아이",
-   "title": "QA 엔지니어 (Pivo 앱·웹·HW 연동)",
-   "experience": "3~8년",
-   "location": "서울 강남구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55467556",
-   "deadline": "2026-12-02",
-   "notes": "Android OS, Confluence, Crashlytics, iOS, Jira",
    "work_type": "국내"
   },
   {
