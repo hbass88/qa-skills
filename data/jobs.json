@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03 01:28 KST",
- "total": 136,
+ "updated_at": "2026-12-04 05:46 KST",
+ "total": 146,
  "jobs": [
   {
    "company": "카카오",
@@ -375,81 +375,92 @@
    "verified": "2026-08-18"
   },
   {
-   "company": "kakao mobility",
-   "title": "[공동체] 카카오모빌리티 QA 엔지니어",
-   "experience": "-",
-   "location": "판교",
-   "source": "기업 채용페이지",
-   "url": "https://careers.kakao.com/jobs/S-4732",
-   "deadline": "상시",
-   "notes": "카카오 공식 채용 API 수집",
-   "work_type": "국내"
-  },
-  {
-   "company": "Coupang",
-   "title": "Manager, Customer Service Quality Assurance",
+   "company": "우아한형제들(배달의민족)",
+   "title": "QA Engineer(Test)",
    "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317393",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401705",
    "deadline": "상시",
-   "notes": "2026-11-30 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "Coupang",
-   "title": "Senior Manager, CS QA & Performance Management",
-   "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
-   "deadline": "상시",
-   "notes": "2026-12-02 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "Coupang",
-   "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
-   "experience": "공고 참조",
-   "location": "Seoul, South Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
-   "deadline": "상시",
-   "notes": "2026-12-02 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer (1-Year Contract)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
-   "deadline": "상시",
-   "notes": "2026-12-01 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer Intern (3-month Internship)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
-   "deadline": "상시",
-   "notes": "2026-12-01 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Welo Data",
-   "title": "Crux - Video and Audio QA - English (US)",
-   "experience": "공고 참조",
-   "location": "풀리모트 (USA Only)",
-   "source": "WeWorkRemotely",
-   "url": "https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
-   "deadline": "미표기",
    "notes": "",
-   "work_type": "리모트"
+   "work_type": "국내"
+  },
+  {
+   "company": "우아한형제들(배달의민족)",
+   "title": "QA Engineer(자동화 및 품질 전략)",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401702",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "매니코어소프트",
+   "title": "품질관리(QM/QA) 선임 과장급",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401638",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "더파운더즈",
+   "title": "품질관리 매니저 (QA)",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401545",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "파마리서치",
+   "title": "의료기기 QMS 담당 (QA)",
+   "experience": "공고 참조",
+   "location": "강원",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401452",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "파마리서치",
+   "title": "밸리데이션 담당 (QA)",
+   "experience": "공고 참조",
+   "location": "강원",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401450",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "파마리서치",
+   "title": "품질보증(QA) 담당",
+   "experience": "공고 참조",
+   "location": "강원",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/401448",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "앤서스랩코리아",
+   "title": "Casino Platform QA",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/400930",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
   },
   {
    "company": "토스뱅크",
@@ -474,17 +485,6 @@
    "work_type": "국내"
   },
   {
-   "company": "롯데그룹 (LOTTE)",
-   "title": "[롯데바이오로직스] Field QA",
-   "experience": "공고 참조",
-   "location": "인천",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/400139",
-   "deadline": "2026-12-03",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "사이드코리아",
    "title": "[재택] 게임 Localization QA 매니저(Manager)",
    "experience": "공고 참조",
@@ -492,17 +492,6 @@
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/399930",
    "deadline": "2026-12-20",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "우리엔",
-   "title": "[중견 계열사] QA Engineer",
-   "experience": "공고 참조",
-   "location": "경기",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/399897",
-   "deadline": "2026-12-11",
    "notes": "",
    "work_type": "국내"
   },
@@ -557,17 +546,6 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/399376",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "워시스왓(세탁특공대)",
-   "title": "QA Manager",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/399315",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -629,7 +607,7 @@
   },
   {
    "company": "제이앤피메디(JNPMEDI)",
-   "title": "[인턴]] QA Associate (전환형)",
+   "title": "[인턴] QA Associate (전환형)",
    "experience": "공고 참조",
    "location": "인천",
    "source": "Wanted",
@@ -657,17 +635,6 @@
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/396554",
    "deadline": "2026-12-31",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "트래블월렛",
-   "title": "QA Engineer - 3년 이하",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/396054",
-   "deadline": "상시",
    "notes": "",
    "work_type": "국내"
   },
@@ -727,34 +694,12 @@
    "work_type": "국내"
   },
   {
-   "company": "마켓보로",
-   "title": "프로덕트 QA 매니저 (리더)",
-   "experience": "공고 참조",
-   "location": "경기",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/394133",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "직방",
    "title": "QA Engineer (계약직)",
    "experience": "공고 참조",
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/393328",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "이노서스",
-   "title": "의료기기 QA 품질책임자 (GMP / ISO 13485 / FDA · MDR )",
-   "experience": "공고 참조",
-   "location": "경기",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/393245",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -771,13 +716,35 @@
    "work_type": "국내"
   },
   {
-   "company": "앤서스랩코리아",
-   "title": "Casino Platform QA",
+   "company": "씨그로",
+   "title": "AI-Driven QA Engineer(1~2년)",
    "experience": "공고 참조",
    "location": "서울",
    "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/390048",
-   "deadline": "상시",
+   "url": "https://www.wanted.co.kr/wd/391788",
+   "deadline": "2026-12-11",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "씨그로",
+   "title": "AI-Driven QA Lead(3~7년)",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/391782",
+   "deadline": "2026-12-11",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "센트비(Sentbe)",
+   "title": "SentBiz QA",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/390727",
+   "deadline": "2026-12-07",
    "notes": "",
    "work_type": "국내"
   },
@@ -832,17 +799,6 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/388357",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "글로벌머니익스프레스",
-   "title": "QA 리드",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/385818",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -958,34 +914,12 @@
    "work_type": "국내"
   },
   {
-   "company": "우아한형제들(배달의민족)",
-   "title": "QA Engineer(Test)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/361440",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "씨제이올리브영(CJ올리브영)",
    "title": "QA Engineer (Global)",
    "experience": "공고 참조",
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/349340",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "우아한형제들(배달의민족)",
-   "title": "QA Engineer(자동화 및 품질 전략)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/347159",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -1002,12 +936,12 @@
    "work_type": "국내"
   },
   {
-   "company": "코코지",
-   "title": "QA Engineer",
+   "company": "뱅크샐러드",
+   "title": "QA Engineer (QA 엔지니어)",
    "experience": "공고 참조",
    "location": "서울",
    "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/333425",
+   "url": "https://www.wanted.co.kr/wd/331931",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -1096,6 +1030,182 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/342811",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "Senior Manager, CS QA & Performance Management",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
+   "deadline": "상시",
+   "notes": "2026-12-02 업데이트",
+   "work_type": "해외"
+  },
+  {
+   "company": "Coupang",
+   "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
+   "experience": "공고 참조",
+   "location": "Seoul, South Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
+   "deadline": "상시",
+   "notes": "2026-12-02 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer (1-Year Contract)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
+   "deadline": "상시",
+   "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer Intern (3-month Internship)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
+   "deadline": "상시",
+   "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Keeper Security",
+   "title": "QA Analyst, Keeper App (Backend & Platform)",
+   "experience": "공고 참조",
+   "location": "풀리모트 (Anywhere in the World)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
+  },
+  {
+   "company": "Keeper Security",
+   "title": "QA Analyst, Console",
+   "experience": "공고 참조",
+   "location": "풀리모트 (Anywhere in the World)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
+  },
+  {
+   "company": "kakao mobility",
+   "title": "[공동체] 카카오모빌리티 QA 엔지니어",
+   "experience": "-",
+   "location": "판교",
+   "source": "기업 채용페이지",
+   "url": "https://careers.kakao.com/jobs/S-4732",
+   "deadline": "상시",
+   "notes": "카카오 공식 채용 API 수집",
+   "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "Manager, Customer Service Quality Assurance",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317393",
+   "deadline": "상시",
+   "notes": "2026-11-30 업데이트",
+   "work_type": "해외"
+  },
+  {
+   "company": "Welo Data",
+   "title": "Crux - Video and Audio QA - English (US)",
+   "experience": "공고 참조",
+   "location": "풀리모트 (USA Only)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
+  },
+  {
+   "company": "우리엔",
+   "title": "[중견 계열사] QA Engineer",
+   "experience": "공고 참조",
+   "location": "경기",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/399897",
+   "deadline": "2026-12-11",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "워시스왓(세탁특공대)",
+   "title": "QA Manager",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/399315",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "트래블월렛",
+   "title": "QA Engineer - 3년 이하",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/396054",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "마켓보로",
+   "title": "프로덕트 QA 매니저 (리더)",
+   "experience": "공고 참조",
+   "location": "경기",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/394133",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "이노서스",
+   "title": "의료기기 QA 품질책임자 (GMP / ISO 13485 / FDA · MDR )",
+   "experience": "공고 참조",
+   "location": "경기",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/393245",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "글로벌머니익스프레스",
+   "title": "QA 리드",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/385818",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "코코지",
+   "title": "QA Engineer",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/333425",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
