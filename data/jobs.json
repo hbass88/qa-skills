@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 05:46 KST",
+ "updated_at": "2026-12-04 19:27 KST",
  "total": 146,
  "jobs": [
   {
@@ -373,6 +373,61 @@
    "notes": "아시아·유럽 분산 팀의 Playwright 기반 QA 자동화",
    "work_type": "리모트",
    "verified": "2026-08-18"
+  },
+  {
+   "company": "Coupang",
+   "title": "Senior Manager, CS QA & Performance Management",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
+   "deadline": "상시",
+   "notes": "2026-12-02 업데이트",
+   "work_type": "해외"
+  },
+  {
+   "company": "Coupang",
+   "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
+   "experience": "공고 참조",
+   "location": "Seoul, South Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
+   "deadline": "상시",
+   "notes": "2026-12-02 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer (1-Year Contract)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
+   "deadline": "상시",
+   "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer Intern (3-month Internship)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
+   "deadline": "상시",
+   "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Keeper Security",
+   "title": "QA Analyst, Keeper App (Backend & Platform)",
+   "experience": "공고 참조",
+   "location": "풀리모트 (Anywhere in the World)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
   },
   {
    "company": "우아한형제들(배달의민족)",
@@ -1033,61 +1088,6 @@
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
-  },
-  {
-   "company": "Coupang",
-   "title": "Senior Manager, CS QA & Performance Management",
-   "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
-   "deadline": "상시",
-   "notes": "2026-12-02 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "Coupang",
-   "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
-   "experience": "공고 참조",
-   "location": "Seoul, South Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
-   "deadline": "상시",
-   "notes": "2026-12-02 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer (1-Year Contract)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
-   "deadline": "상시",
-   "notes": "2026-12-01 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer Intern (3-month Internship)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
-   "deadline": "상시",
-   "notes": "2026-12-01 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Keeper Security",
-   "title": "QA Analyst, Keeper App (Backend & Platform)",
-   "experience": "공고 참조",
-   "location": "풀리모트 (Anywhere in the World)",
-   "source": "WeWorkRemotely",
-   "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
-   "deadline": "미표기",
-   "notes": "",
-   "work_type": "리모트"
   },
   {
    "company": "Keeper Security",
