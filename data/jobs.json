@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06 10:56 KST",
- "total": 146,
+ "updated_at": "2026-12-07 11:08 KST",
+ "total": 147,
  "jobs": [
   {
    "company": "카카오",
@@ -375,6 +375,28 @@
    "verified": "2026-08-18"
   },
   {
+   "company": "프라이빗테크놀로지",
+   "title": "제품 QA 경력자 채용",
+   "experience": "3~7년",
+   "location": "서울 마포구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55670301",
+   "deadline": "2027-01-05",
+   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
+   "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
+   "experience": "공고 참조",
+   "location": "Seoul, South Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
+   "deadline": "상시",
+   "notes": "2026-12-06 업데이트",
+   "work_type": "국내"
+  },
+  {
    "company": "Coupang",
    "title": "Senior Manager, CS QA & Performance Management",
    "experience": "공고 참조",
@@ -384,17 +406,6 @@
    "deadline": "상시",
    "notes": "2026-12-02 업데이트",
    "work_type": "해외"
-  },
-  {
-   "company": "Coupang",
-   "title": "[쿠팡] Senior Quality Assurance Specialist (육아휴직 대체 계약직)",
-   "experience": "공고 참조",
-   "location": "Seoul, South Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
-   "deadline": "상시",
-   "notes": "2026-12-02 업데이트",
-   "work_type": "국내"
   },
   {
    "company": "Moloco",
@@ -417,6 +428,17 @@
    "deadline": "상시",
    "notes": "2026-12-01 업데이트",
    "work_type": "국내"
+  },
+  {
+   "company": "TXP",
+   "title": "Senior QA Automation Engineer  (Playwright)",
+   "experience": "공고 참조",
+   "location": "풀리모트 (Europe Only)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/txp-senior-qa-automation-engineer-playwright?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
   },
   {
    "company": "Keeper Security",
@@ -1450,17 +1472,6 @@
    "url": "https://www.wanted.co.kr/wd/374617",
    "deadline": "상시",
    "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "프라이빗테크놀로지",
-   "title": "제품 QA 경력자 채용",
-   "experience": "3~7년",
-   "location": "서울 마포구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55438241",
-   "deadline": "2026-12-06",
-   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
    "work_type": "국내"
   },
   {
