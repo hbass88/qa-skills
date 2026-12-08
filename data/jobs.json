@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 11:08 KST",
+ "updated_at": "2026-12-08 15:55 KST",
  "total": 147,
  "jobs": [
   {
@@ -375,14 +375,25 @@
    "verified": "2026-08-18"
   },
   {
-   "company": "프라이빗테크놀로지",
-   "title": "제품 QA 경력자 채용",
-   "experience": "3~7년",
-   "location": "서울 마포구",
+   "company": "페이타랩",
+   "title": "QA Engineer (경력 7~10년)",
+   "experience": "7~10년",
+   "location": "서울 강남구",
    "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55670301",
-   "deadline": "2027-01-05",
-   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
+   "url": "https://jumpit.saramin.co.kr/position/55671050",
+   "deadline": "2026-12-24",
+   "notes": "Jenkins, Playwright, Python, Selenium, QA",
+   "work_type": "국내"
+  },
+  {
+   "company": "페이타랩",
+   "title": "QA Engineer (경력 3~6년)",
+   "experience": "3~6년",
+   "location": "서울 강남구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55671060",
+   "deadline": "2026-12-24",
+   "notes": "Jenkins, Playwright, Python, Selenium, QA",
    "work_type": "국내"
   },
   {
@@ -395,6 +406,17 @@
    "deadline": "상시",
    "notes": "2026-12-06 업데이트",
    "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "Quality Assurance Associate (Customer Experience)",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8404687",
+   "deadline": "상시",
+   "notes": "2026-12-07 업데이트",
+   "work_type": "해외"
   },
   {
    "company": "Coupang",
@@ -427,6 +449,17 @@
    "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
    "deadline": "상시",
    "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "프라이빗테크놀로지",
+   "title": "제품 QA 경력자 채용",
+   "experience": "3~7년",
+   "location": "서울 마포구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55670301",
+   "deadline": "2027-01-05",
+   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
    "work_type": "국내"
   },
   {
@@ -628,17 +661,6 @@
    "work_type": "국내"
   },
   {
-   "company": "에스케이그룹 (SK)",
-   "title": "[SK biotek] SK바이오텍 Microbiology QA Specialist",
-   "experience": "공고 참조",
-   "location": "세종",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/398851",
-   "deadline": "2026-12-07",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "휴로틱스",
    "title": "[제품개발본부] SQA 소프트웨어 품질 담당자",
    "experience": "공고 참조",
@@ -811,17 +833,6 @@
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/391782",
    "deadline": "2026-12-11",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "센트비(Sentbe)",
-   "title": "SentBiz QA",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/390727",
-   "deadline": "2026-12-07",
    "notes": "",
    "work_type": "국내"
   },
@@ -1626,17 +1637,6 @@
    "url": "https://www.coupang.jobs/en/jobs/?gh_jid=7994912",
    "deadline": "상시",
    "notes": "2026-08-10 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "Coupang",
-   "title": "Quality Assurance Associate (Customer Experience)",
-   "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8118882",
-   "deadline": "상시",
-   "notes": "2026-08-13 업데이트",
    "work_type": "해외"
   },
   {
