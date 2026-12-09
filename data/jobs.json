@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 15:55 KST",
+ "updated_at": "2026-12-09 14:10 KST",
  "total": 147,
  "jobs": [
   {
@@ -375,28 +375,6 @@
    "verified": "2026-08-18"
   },
   {
-   "company": "페이타랩",
-   "title": "QA Engineer (경력 7~10년)",
-   "experience": "7~10년",
-   "location": "서울 강남구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55671050",
-   "deadline": "2026-12-24",
-   "notes": "Jenkins, Playwright, Python, Selenium, QA",
-   "work_type": "국내"
-  },
-  {
-   "company": "페이타랩",
-   "title": "QA Engineer (경력 3~6년)",
-   "experience": "3~6년",
-   "location": "서울 강남구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55671060",
-   "deadline": "2026-12-24",
-   "notes": "Jenkins, Playwright, Python, Selenium, QA",
-   "work_type": "국내"
-  },
-  {
    "company": "Coupang",
    "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
    "experience": "공고 참조",
@@ -449,6 +427,28 @@
    "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
    "deadline": "상시",
    "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "페이타랩",
+   "title": "QA Engineer (경력 7~10년)",
+   "experience": "7~10년",
+   "location": "서울 강남구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55671050",
+   "deadline": "2026-12-24",
+   "notes": "Jenkins, Playwright, Python, Selenium, QA",
+   "work_type": "국내"
+  },
+  {
+   "company": "페이타랩",
+   "title": "QA Engineer (경력 3~6년)",
+   "experience": "3~6년",
+   "location": "서울 강남구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55671060",
+   "deadline": "2026-12-24",
+   "notes": "Jenkins, Playwright, Python, Selenium, QA",
    "work_type": "국내"
   },
   {
