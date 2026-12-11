@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10 18:04 KST",
- "total": 147,
+ "updated_at": "2026-12-11 19:40 KST",
+ "total": 146,
  "jobs": [
   {
    "company": "카카오",
@@ -1406,17 +1406,6 @@
    "url": "https://jumpit.saramin.co.kr/position/55563439",
    "deadline": "2026-12-15",
    "notes": "Amazon EMR, Jira, MSSQL, MySQL, Playwright",
-   "work_type": "국내"
-  },
-  {
-   "company": "플래티어",
-   "title": "[AI CX사업부문] QA 엔지니어",
-   "experience": "3~6년",
-   "location": "서울 송파구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55531513",
-   "deadline": "2026-12-10",
-   "notes": "DBeaver, GitHub, MongoDB, Playwright, Postman",
    "work_type": "국내"
   },
   {
