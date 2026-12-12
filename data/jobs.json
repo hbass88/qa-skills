@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11 19:40 KST",
- "total": 146,
+ "updated_at": "2026-12-12 19:47 KST",
+ "total": 143,
  "jobs": [
   {
    "company": "카카오",
@@ -815,28 +815,6 @@
    "work_type": "국내"
   },
   {
-   "company": "씨그로",
-   "title": "AI-Driven QA Engineer(1~2년)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/391788",
-   "deadline": "2026-12-11",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "씨그로",
-   "title": "AI-Driven QA Lead(3~7년)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/391782",
-   "deadline": "2026-12-11",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "노타(Nota)",
    "title": "[Technical Operations] QA Engineer",
    "experience": "공고 참조",
@@ -1165,17 +1143,6 @@
    "deadline": "미표기",
    "notes": "",
    "work_type": "리모트"
-  },
-  {
-   "company": "우리엔",
-   "title": "[중견 계열사] QA Engineer",
-   "experience": "공고 참조",
-   "location": "경기",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/399897",
-   "deadline": "2026-12-11",
-   "notes": "",
-   "work_type": "국내"
   },
   {
    "company": "워시스왓(세탁특공대)",
