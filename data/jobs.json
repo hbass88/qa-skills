@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 17:55 KST",
+ "updated_at": "2026-12-14 18:12 KST",
  "total": 143,
  "jobs": [
   {
@@ -375,6 +375,17 @@
    "verified": "2026-08-18"
   },
   {
+   "company": "프라이빗테크놀로지",
+   "title": "제품 QA 경력자 채용",
+   "experience": "3~7년",
+   "location": "서울 마포구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55670301",
+   "deadline": "2027-01-05",
+   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
+   "work_type": "국내"
+  },
+  {
    "company": "Coupang",
    "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
    "experience": "공고 참조",
@@ -449,17 +460,6 @@
    "url": "https://jumpit.saramin.co.kr/position/55671060",
    "deadline": "2026-12-24",
    "notes": "Jenkins, Playwright, Python, Selenium, QA",
-   "work_type": "국내"
-  },
-  {
-   "company": "프라이빗테크놀로지",
-   "title": "제품 QA 경력자 채용",
-   "experience": "3~7년",
-   "location": "서울 마포구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55670301",
-   "deadline": "2027-01-05",
-   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
    "work_type": "국내"
   },
   {
