@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14 18:12 KST",
- "total": 143,
+ "updated_at": "2026-12-16 00:08 KST",
+ "total": 142,
  "jobs": [
   {
    "company": "카카오",
@@ -375,17 +375,6 @@
    "verified": "2026-08-18"
   },
   {
-   "company": "프라이빗테크놀로지",
-   "title": "제품 QA 경력자 채용",
-   "experience": "3~7년",
-   "location": "서울 마포구",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55670301",
-   "deadline": "2027-01-05",
-   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
-   "work_type": "국내"
-  },
-  {
    "company": "Coupang",
    "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
    "experience": "공고 참조",
@@ -438,6 +427,17 @@
    "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
    "deadline": "상시",
    "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "프라이빗테크놀로지",
+   "title": "제품 QA 경력자 채용",
+   "experience": "3~7년",
+   "location": "서울 마포구",
+   "source": "Jumpit",
+   "url": "https://jumpit.saramin.co.kr/position/55670301",
+   "deadline": "2027-01-05",
+   "notes": "Debian, iOS, Linux, macOS, Ubuntu",
    "work_type": "국내"
   },
   {
@@ -1362,17 +1362,6 @@
    "url": "https://jumpit.saramin.co.kr/position/55592327",
    "deadline": "2026-12-16",
    "notes": "Confluence, Figma, Jira, Postman, Python",
-   "work_type": "국내"
-  },
-  {
-   "company": "우리엔",
-   "title": "[중견 계열사] QA 엔지니어(계약직)",
-   "experience": "3~10년",
-   "location": "경기 화성시",
-   "source": "Jumpit",
-   "url": "https://jumpit.saramin.co.kr/position/55563439",
-   "deadline": "2026-12-15",
-   "notes": "Amazon EMR, Jira, MSSQL, MySQL, Playwright",
    "work_type": "국내"
   },
   {
