@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19 08:57 KST",
- "total": 155,
+ "updated_at": "2026-12-20 08:37 KST",
+ "total": 156,
  "jobs": [
   {
    "company": "카카오",
@@ -406,6 +406,17 @@
    "deadline": "상시",
    "notes": "2026-12-02 업데이트",
    "work_type": "해외"
+  },
+  {
+   "company": "ClickHouse",
+   "title": "Cloud QA Engineer",
+   "experience": "공고 참조",
+   "location": "풀리모트 (Europe Only)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
   },
   {
    "company": "Moloco",
