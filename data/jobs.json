@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22 11:27 KST",
- "total": 155,
+ "updated_at": "2026-12-23 09:51 KST",
+ "total": 158,
  "jobs": [
   {
    "company": "카카오",
@@ -386,63 +386,52 @@
    "work_type": "국내"
   },
   {
-   "company": "Coupang",
-   "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
+   "company": "서북",
+   "title": "[포토이즘] 시니어 QA 엔지니어",
    "experience": "공고 참조",
-   "location": "Seoul, South Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/404694",
    "deadline": "상시",
-   "notes": "2026-12-06 업데이트",
-   "work_type": "국내"
-  },
-  {
-   "company": "Coupang",
-   "title": "Senior Manager, CS QA & Performance Management",
-   "experience": "공고 참조",
-   "location": "Taipei, Taiwan",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
-   "deadline": "상시",
-   "notes": "2026-12-02 업데이트",
-   "work_type": "해외"
-  },
-  {
-   "company": "ClickHouse",
-   "title": "Cloud QA Engineer",
-   "experience": "공고 참조",
-   "location": "풀리모트 (Europe Only)",
-   "source": "WeWorkRemotely",
-   "url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "deadline": "미표기",
    "notes": "",
-   "work_type": "리모트"
-  },
-  {
-   "company": "Moloco",
-   "title": "QA Engineer (1-Year Contract)",
-   "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
-   "deadline": "상시",
-   "notes": "2026-12-01 업데이트",
    "work_type": "국내"
   },
   {
-   "company": "Moloco",
-   "title": "QA Engineer Intern (3-month Internship)",
+   "company": "비바리퍼블리카(토스)",
+   "title": "QA Specialist (계약직)",
    "experience": "공고 참조",
-   "location": "Seoul, Korea",
-   "source": "기업 채용페이지 (Greenhouse)",
-   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/404541",
+   "deadline": "2027-01-03",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "에스케이그룹 (SK)",
+   "title": "[SK biotek] [경력] SK바이오텍 품질보증원(QA)",
+   "experience": "공고 참조",
+   "location": "세종",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/404378",
+   "deadline": "2027-01-11",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "비큐에이아이",
+   "title": "AI 데이터 품질 검증 담당자(Data QA)",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/404167",
    "deadline": "상시",
-   "notes": "2026-12-01 업데이트",
+   "notes": "",
    "work_type": "국내"
   },
   {
    "company": "스콘에이아이(SconAI)",
-   "title": "[AI 통역 서비스] QA 엔지니어",
+   "title": "[AI 통역 서비스] QA",
    "experience": "공고 참조",
    "location": "서울",
    "source": "Wanted",
@@ -469,17 +458,6 @@
    "location": "경기",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/403648",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "비큐에이아이",
-   "title": "AI 데이터 품질 검증 담당자(Data QA)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/403437",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -650,17 +628,6 @@
    "work_type": "국내"
   },
   {
-   "company": "앤서스랩코리아",
-   "title": "Casino Platform QA",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/400930",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "토스뱅크",
    "title": "QA Specialist (일반계약직)",
    "experience": "공고 참조",
@@ -679,6 +646,17 @@
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/400544",
    "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "사이드코리아",
+   "title": "[재택] 게임 Localization QA 매니저(Manager)",
+   "experience": "공고 참조",
+   "location": "전남",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/399930",
+   "deadline": "2026-12-31",
    "notes": "",
    "work_type": "국내"
   },
@@ -755,17 +733,6 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/397373",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "몰로코",
-   "title": "QA Engineer (1-Year Contract)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/397130",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -881,17 +848,6 @@
    "work_type": "국내"
   },
   {
-   "company": "엔에이치엔커머스(nhn커머스)",
-   "title": "QA 담당자",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/388627",
-   "deadline": "2026-12-22",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "마키나락스",
    "title": "[QA] QA Engineer",
    "experience": "공고 참조",
@@ -953,17 +909,6 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/380516",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "그래비티랩스",
-   "title": "QA Engineer",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/373215",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -1063,6 +1008,94 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/342811",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "[쿠팡] 로켓프레시 QA 담당자 (육아휴직 대체 계약직)",
+   "experience": "공고 참조",
+   "location": "Seoul, South Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8432783",
+   "deadline": "상시",
+   "notes": "2026-12-21 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Coupang",
+   "title": "Senior Manager, CS QA & Performance Management",
+   "experience": "공고 참조",
+   "location": "Taipei, Taiwan",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8317551",
+   "deadline": "상시",
+   "notes": "2026-12-02 업데이트",
+   "work_type": "해외"
+  },
+  {
+   "company": "ClickHouse",
+   "title": "Cloud QA Engineer",
+   "experience": "공고 참조",
+   "location": "풀리모트 (Europe Only)",
+   "source": "WeWorkRemotely",
+   "url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "deadline": "미표기",
+   "notes": "",
+   "work_type": "리모트"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer (1-Year Contract)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
+   "deadline": "상시",
+   "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "Moloco",
+   "title": "QA Engineer Intern (3-month Internship)",
+   "experience": "공고 참조",
+   "location": "Seoul, Korea",
+   "source": "기업 채용페이지 (Greenhouse)",
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
+   "deadline": "상시",
+   "notes": "2026-12-01 업데이트",
+   "work_type": "국내"
+  },
+  {
+   "company": "앤서스랩코리아",
+   "title": "Casino Platform QA",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/400930",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "몰로코",
+   "title": "QA Engineer (1-Year Contract)",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/397130",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "그래비티랩스",
+   "title": "QA Engineer",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/373215",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
