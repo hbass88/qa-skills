@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31 10:23 KST",
- "total": 162,
+ "updated_at": "2027-01-01 10:43 KST",
+ "total": 159,
  "jobs": [
   {
    "company": "카카오",
@@ -59,18 +59,6 @@
    "url": "https://toss.im/career/job-detail?job_id=4759208003",
    "deadline": "상시",
    "notes": "결제(PG) 도메인 QA 조직 리드",
-   "work_type": "국내",
-   "verified": "2026-08-18"
-  },
-  {
-   "company": "티맵모빌리티 (SK)",
-   "title": "QA Automation Engineer",
-   "experience": "경력",
-   "location": "서울",
-   "source": "기업 채용페이지",
-   "url": "https://www.skcareers.com/Recruit/Detail/R260339",
-   "deadline": "2026-12-31",
-   "notes": "SK Careers 공고 — UI/API 테스트 자동화 플랫폼 구축·운영",
    "work_type": "국내",
    "verified": "2026-08-18"
   },
@@ -705,17 +693,6 @@
    "work_type": "국내"
   },
   {
-   "company": "사이드코리아",
-   "title": "[재택] 게임 Localization QA 매니저(Manager)",
-   "experience": "공고 참조",
-   "location": "전남",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/399930",
-   "deadline": "2026-12-31",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "백패커",
    "title": "QA Engineer (계약직)",
    "experience": "공고 참조",
@@ -804,17 +781,6 @@
    "work_type": "국내"
   },
   {
-   "company": "다키클라우드코리아",
-   "title": "QA 엔지니어 (AI-Driven Verification)",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/396554",
-   "deadline": "2026-12-31",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
    "company": "카디오엑스",
    "title": "Product QA Engineer",
    "experience": "공고 참조",
@@ -876,6 +842,28 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/388987",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "파마리서치",
+   "title": "의료기기 QA/QMS (팀장급)",
+   "experience": "공고 참조",
+   "location": "강원",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/385633",
+   "deadline": "상시",
+   "notes": "",
+   "work_type": "국내"
+  },
+  {
+   "company": "토스증권(toss securities)",
+   "title": "QA Manager",
+   "experience": "공고 참조",
+   "location": "서울",
+   "source": "Wanted",
+   "url": "https://www.wanted.co.kr/wd/384641",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
@@ -1085,28 +1073,6 @@
    "location": "서울",
    "source": "Wanted",
    "url": "https://www.wanted.co.kr/wd/385818",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "파마리서치",
-   "title": "의료기기 QA/QMS (팀장급)",
-   "experience": "공고 참조",
-   "location": "강원",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/385633",
-   "deadline": "상시",
-   "notes": "",
-   "work_type": "국내"
-  },
-  {
-   "company": "토스증권(toss securities)",
-   "title": "QA Manager",
-   "experience": "공고 참조",
-   "location": "서울",
-   "source": "Wanted",
-   "url": "https://www.wanted.co.kr/wd/384641",
    "deadline": "상시",
    "notes": "",
    "work_type": "국내"
